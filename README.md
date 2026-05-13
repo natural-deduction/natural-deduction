@@ -1,10 +1,9 @@
-# Package name
-Package Name
+# Natural deduction
 <pre>
-  pip install package-name
+  pip install natural-deduction
 </pre>
 Then:
 ```Python
   # Python
-  import package_name
+  import natural_deduction
 ```
